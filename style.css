@@ -1,0 +1,13 @@
+body{background-color: lightyellow;}
+  h1{color: blue}
+  h2{color: red}
+  h3{color: green}
+  p{
+  font-family:Arial;
+  font-size:22px;
+    line-height: 1.9;
+  }
+div{
+  margin:20px;
+  padding:10px;
+}
